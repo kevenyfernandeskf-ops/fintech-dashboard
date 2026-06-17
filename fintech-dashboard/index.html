@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KF Pay - Dashboard Financeiro</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="flex flex-col md:flex-row">
+
+        <!-- SIDEBAR -->
+        <aside class="bg-cyan-500 text-white w-full md:w-64 min-h-screen">
+
+            <div class="text-center p-6">
+
+
+                <img
+                    src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+                    alt="Perfil"
+                    class="w-24 h-24 rounded-full mx-auto bg-white p-2 mt-4">
+
+                <h2 class="font-bold text-2xl mt-4">
+                    Bem-vindo
+                </h2>
+
+                <p>
+                    Keveny Fernandes
+                </p>
+
+            </div>
+
+            <nav class="mt-2">
+
+                <a href="#" class="menu-item">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Início</span>
+                </a>
+
+                <a href="#" class="menu-item">
+                    <i class="fa-solid fa-plus"></i>
+                    <span>Registrar Despesas</span>
+                </a>
+
+                <a href="#" class="menu-item">
+                    <i class="fa-solid fa-wallet"></i>
+                    <span>Visualizar Saldo</span>
+                </a>
+
+                <a href="#" class="menu-item">
+                    <i class="fa-solid fa-folder"></i>
+                    <span>Categorias</span>
+                </a>
+
+                <a href="#" class="menu-item">
+                    <i class="fa-solid fa-chart-pie"></i>
+                    <span>Resumo Mensal</span>
+                </a>
+
+                <a href="#" class="menu-item">
+                    <i class="fa-solid fa-gear"></i>
+                    <span>Configurações</span>
+                </a>
+
+                <a href="#" class="menu-item">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    <span>Sair</span>
+                </a>
+
+            </nav>
+
+        </aside>
+
+        <!-- CONTEÚDO PRINCIPAL -->
+        <main class="flex-1 p-6 bg-[#efebeb] min-h-screen">
+
+            <h1 class="text-4xl font-bold">
+                Olá, Keveny!
+            </h1>
+
+            <p class="text-gray-500 text-lg mb-8">
+                Acompanhe suas finanças em tempo real.
+            </p>
+
+            <!-- SALDO E LIMITE -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+
+                <div class="bg-cyan-500 text-white rounded-xl shadow-lg p-6 lg:col-span-2">
+
+                    <h3 class="text-lg">
+                        Saldo Atual
+                    </h3>
+
+                    <h2 class="text-4xl font-bold mt-2">
+                        R$ 1.700,00
+                    </h2>
+
+                    <p class="mt-2">
+                        Disponível em conta
+                    </p>
+
+                </div>
+
+                <div class="bg-white rounded-xl shadow-lg p-6">
+
+                    <h3 class="text-gray-500">
+                        Limite Mensal
+                    </h3>
+
+                    <p class="font-bold text-3xl mt-2">
+                        R$ 3.500,00
+                    </p>
+
+                    <div class="bg-gray-200 h-4 rounded-full mt-4">
+
+                        <div class="bg-cyan-500 h-4 rounded-full w-4/5"></div>
+
+                    </div>
+
+                    <p class="text-sm text-gray-500 mt-2">
+                        80% utilizado
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- RESUMO -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mt-8">
+
+                <div class="bg-white rounded-xl p-5 shadow-lg">
+
+                    <i class="fa-solid fa-arrow-trend-up text-green-500 text-2xl"></i>
+
+                    <h3 class="text-gray-500 mt-3">
+                        Receitas
+                    </h3>
+
+                    <p class="text-green-600 text-2xl font-bold mt-2">
+                        R$ 4.500
+                    </p>
+
+                </div>
+
+                <div class="bg-white rounded-xl p-5 shadow-lg">
+
+                    <i class="fa-solid fa-arrow-trend-down text-red-500 text-2xl"></i>
+
+                    <h3 class="text-gray-500 mt-3">
+                        Despesas
+                    </h3>
+
+                    <p class="text-red-600 text-2xl font-bold mt-2">
+                        R$ 2.800
+                    </p>
+
+                </div>
+
+                <div class="bg-white rounded-xl p-5 shadow-lg">
+
+                    <i class="fa-solid fa-bullseye text-cyan-500 text-2xl"></i>
+
+                    <h3 class="text-gray-500 mt-3">
+                        Saldo Restante
+                    </h3>
+
+                    <p class="text-2xl font-bold mt-2">
+                        R$ 1.700
+                    </p>
+
+                </div>
+
+                <div class="bg-white rounded-xl p-5 shadow-lg">
+
+                    <i class="fa-solid fa-receipt text-yellow-500 text-2xl"></i>
+
+                    <h3 class="text-gray-500 mt-3">
+                        Transações
+                    </h3>
+
+                    <p class="text-2xl font-bold mt-2">
+                        15
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- META FINANCEIRA -->
+            <div class="bg-white rounded-xl shadow-lg p-6 mt-8">
+
+                <h2 class="font-bold text-xl">
+                    Meta Financeira
+                </h2>
+
+                <p class="text-gray-500 mt-2">
+                    Reserva de Emergência
+                </p>
+
+                <div class="bg-gray-200 h-4 rounded-full mt-4">
+
+                    <div class="bg-green-500 h-4 rounded-full w-3/5"></div>
+
+                </div>
+
+                <p class="mt-3">
+                    R$ 6.000 de R$ 10.000
+                </p>
+
+            </div>
+
+            <!-- TABELA -->
+            <div class="bg-white rounded-xl shadow-lg mt-8 overflow-hidden">
+
+                <div class="bg-cyan-500 text-white p-4 font-bold">
+                    Transações Recentes
+                </div>
+
+                <table class="w-full">
+
+                    <thead>
+
+                        <tr class="bg-gray-100">
+
+                            <th class="p-3 text-left">Descrição</th>
+                            <th class="p-3 text-left">Categoria</th>
+                            <th class="p-3 text-left">Data</th>
+                            <th class="p-3 text-right">Valor</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr class="border-b">
+
+                            <td class="p-3">Uber</td>
+                            <td class="p-3">Transporte</td>
+                            <td class="p-3">05/06/2026</td>
+                            <td class="p-3 text-right text-red-500">
+                                -R$ 32,45
+                            </td>
+
+                        </tr>
+
+                        <tr class="border-b">
+
+                            <td class="p-3">Cinema</td>
+                            <td class="p-3">Lazer</td>
+                            <td class="p-3">04/06/2026</td>
+                            <td class="p-3 text-right text-red-500">
+                                -R$ 150,00
+                            </td>
+
+                        </tr>
+
+                        <tr class="border-b">
+
+                            <td class="p-3">Supermercado</td>
+                            <td class="p-3">Alimentação</td>
+                            <td class="p-3">03/06/2026</td>
+                            <td class="p-3 text-right text-red-500">
+                                -R$ 457,98
+                            </td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td class="p-3">Salário</td>
+                            <td class="p-3">Receita</td>
+                            <td class="p-3">01/06/2026</td>
+                            <td class="p-3 text-right text-green-500">
+                                +R$ 5.000,00
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <!-- ALERTAS -->
+            <div class="bg-white rounded-xl shadow-lg mt-8 overflow-hidden">
+
+                <div class="bg-cyan-500 text-white p-4 font-bold">
+                    Alertas Financeiros
+                </div>
+
+                <div class="p-5 space-y-4">
+
+                    <p>
+                        ⚠️ Você utilizou 62% do orçamento mensal.
+                    </p>
+
+                    <p>
+                        ⚠️ Moradia representa 48% das despesas.
+                    </p>
+
+                    <p>
+                        ⚠️ Gastos com lazer aumentaram este mês.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- RODAPÉ -->
+            <footer class="mt-10 text-center text-gray-500">
+
+                FintechApp - Versão 1.0.0
+                <br>
+                © 2026 Todos os direitos reservados pessoais
+
+            </footer>
+
+        </main>
+
+    </div>
+
+</body>
+
+</html>
